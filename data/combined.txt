@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-11-28
+# progressive-email-suppression — generated 2026-11-29
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 72146 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 72143 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -12671,7 +12671,6 @@ callpage.work
 callthegymguy.top
 callwer.com
 calmdoorway.homes
-calmgatot.net
 calmpros.com
 calmriver.info
 calnam.com
@@ -20331,7 +20330,6 @@ egru.sld.tw
 egsouq.shop
 eguccibag-sales.com
 egumail.com
-egute.space
 egveno.xyz
 egvgtbz.xorg.pl
 egvoo.com
@@ -30851,7 +30849,6 @@ humanadventure.com
 humancoder.com
 humanconnect.com
 humanstudy.ru
-humanzty.com
 humble.digital
 humblegod.rocks
 hummarus24.biz
@@ -30865,6 +30862,7 @@ hundemassage.de
 hunf.com
 hung89.click
 hungclone.xyz
+hungfb.com
 hungpackage.com
 hungta2.com
 hungtaote.com
@@ -33308,6 +33306,7 @@ iwnntnfe.com
 iwoc.de
 iwrk.ru
 iwtclocks.com
+iwundar.com
 iwv06uutxic3r.cf
 iwv06uutxic3r.ga
 iwv06uutxic3r.gq
@@ -35800,7 +35799,6 @@ kmfdesign.com
 kmhow.com
 kmjp.luk2.com
 kmjq.luk2.com
-kmjy7.anonbox.net
 kmkl.de
 kmoduy.buzz
 kmonkeyd.com
@@ -36123,7 +36121,6 @@ krasavtsev-ua.pp.ua
 krasivie-parki.ru
 kravify.com
 kravintis.cfd
-kraydon.cfd
 krd.ag
 kre8ivelance.com
 kreabaka.site
@@ -42300,7 +42297,6 @@ missthegame.com
 missyhg.com
 misteacher.com
 mister-x.gq
-misternano.nl
 misterpinball.de
 mistressnatasha.net
 mistridai.com
@@ -53835,6 +53831,7 @@ rigionse.site
 rigtmail.com
 rijschoolcosma-nijmegen.nl
 rika0525.com
+rikihomopremium.com
 rikka0612.site
 riko.my
 riku5210.akio94.downloadism.top
@@ -64969,6 +64966,7 @@ uwemail.com
 uwesport.com
 uwillsuc.pw
 uwimail.com
+uwjvu.anonbox.net
 uwmail.com
 uwml.com
 uwomail.com
@@ -68661,7 +68659,6 @@ xasems.com
 xasqvz.com
 xatovzzgb.pl
 xaudep.com
-xaviestore.xyz
 xavnotes.instambox.com
 xaxugen.org
 xaxx.ml
