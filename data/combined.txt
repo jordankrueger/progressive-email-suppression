@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-11-29
+# progressive-email-suppression — generated 2026-11-30
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 72143 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 72165 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -1098,7 +1098,6 @@
 216gmail.com
 218gmail.com
 219gmail.com
-21cn.com
 21daysugardetoxreview.org
 21email4now.info
 21hotmail.com
@@ -2304,7 +2303,6 @@
 522885.xyz
 522gmail.com
 523gmail.com
-524446913.xyz
 524gmail.com
 5258v.com
 525gmail.com
@@ -3080,7 +3078,6 @@
 7qrtbew5cigi.tk
 7rent.top
 7rtay.info
-7rv.es
 7rx24.com
 7seatercarsz.com
 7startruckdrivingschool.com
@@ -3551,6 +3548,7 @@
 990907.xyz
 990ys.com
 991-sh.top
+9911000.xyz
 991gmail.com
 99236.xyz
 992551.xyz
@@ -5331,6 +5329,7 @@ aivtxkvmzl29cm4gr.ml
 aivtxkvmzl29cm4gr.tk
 aiworldx.com
 aiwozhongguo.office.gy
+aixel.site
 aixind.com
 aixne.com
 aixnv.com
@@ -6170,6 +6169,7 @@ anadoo.fr
 anaf.com
 anafentos.com
 anahiem.com
+anajak.app
 anajak.sbs
 anajakstore.site
 anakindonesiamenghafal.com
@@ -7793,7 +7793,6 @@ avaazz.org
 avaba.ru
 available-home.com
 availablemail.igg.biz
-availablewibowo.biz
 availors.com
 avainternational.com
 avalentra.cfd
@@ -11485,6 +11484,9 @@ brasildigitalmotors.com
 brasillimousine.com
 brasilybelleza.com
 brassband2.com
+brassblink.lol
+brassdovetail.lol
+brassrill.lol
 brasx.org
 bratsey.com
 bratwurst.dnsabr.com
@@ -12285,6 +12287,7 @@ bvngf.com
 bvoqi.anonbox.net
 bvoxsleeps.com
 bvqjwzeugmk.pl
+bvwk7.anonbox.net
 bvwtu.anonbox.net
 bvx3l.anonbox.net
 bvxay.anonbox.net
@@ -12555,7 +12558,6 @@ c6h12o6.gq
 c6h12o6.ml
 c6h12o6.tk
 c6loaadz.ru
-c73cz.anonbox.net
 c7fk799.com
 c81hofab1ay9ka.cf
 c81hofab1ay9ka.ga
@@ -18774,6 +18776,7 @@ dovereducationlink.com
 dovpx.tokyo
 dovrek.cfd
 dovusoyun.com
+dowelquiverpaydown.lol
 dowesync.com
 dowlex.co.uk
 dowment.site
@@ -19969,6 +19972,7 @@ ebar.site
 ebarg.net
 ebaymail.com
 ebbob.com
+ebbpistonmossrows.xyz
 ebbrands.com
 ebctc.com
 ebdbuuxxy.pl
@@ -25941,6 +25945,7 @@ geteit.com
 getek.tech
 getemail.space
 getemail.tech
+getfinders.com
 getfollowers24.biz
 getfreebook.site
 getfreecoupons.org
@@ -26041,7 +26046,6 @@ gewqsza.com
 gexik.com
 gf-roofing-contractors.co.uk
 gf.wlot.in
-gfacc.net
 gfcnet.com
 gfcom.com
 gfdrwqwex.com
@@ -26404,6 +26408,7 @@ glasnik.info
 glasrose.de
 glassaas.site
 glassandcandles.com
+glassbrink.lol
 glasscanisterheaven.com
 glasses88.com
 glassesoutletsaleuk.co.uk
@@ -28611,6 +28616,7 @@ haomei456.com
 haoniubia.cc
 haosuhong.com
 haotmail.com
+haotunel.com
 haowanyou.site
 haoyunlaiba.cc
 happenhotel.com
@@ -34366,6 +34372,7 @@ journeybearing.lol
 journeyliquids.com
 journeys.group
 jourrapide.com
+jovirahabit.lol
 jovo.app
 jowabols.com
 joxvlp.bond
@@ -35222,6 +35229,7 @@ kellychibale-researchgroup-uct.com
 kellycro.ml
 kellyspetcare.com
 kelmun.click
+kelomo.site
 kelseyball.xyz
 keluaranhk.online
 keluruk.fun
@@ -35709,6 +35717,7 @@ kkkoouy.cyou
 kkkzzz.cz.cc
 kkmail.be
 kkmjnhff.com
+kknoc.com
 kkomimi.com
 kkoup.com
 kkr47748fgfbef.cf
@@ -36201,6 +36210,7 @@ krxr.ru
 krxt.com
 kryptech.xyz
 kryptexsecuremax.club
+kryptixbrowser.com
 krypton.tk
 kryptonqq.com
 krysentra.cfd
@@ -36478,6 +36488,7 @@ kylemaguire.com
 kylemorin.co
 kylesphotography.com
 kylinara.ru
+kylixmere.lol
 kynesia.bond
 kynet.be
 kynninc.com
@@ -39085,6 +39096,7 @@ lynwise.shop
 lyonsteamrealtors.com
 lyqmeu.xyz
 lyqo9g.xyz
+lyreglide.lol
 lyricauthority.com
 lyrics-lagu.me
 lyricshnagu.com
@@ -40521,6 +40533,7 @@ mailtiktoknew.us
 mailtimail.co.tv
 mailtion.xyz
 mailtmk.com
+mailtmp.me
 mailto.buzz
 mailto.plus
 mailtod.com
@@ -41132,6 +41145,8 @@ masterofwarcraft.net
 mastersato.cloud
 mastersstar.me
 masteryforn.shop
+mastmember.com.tr
+mastmember.site
 masto.link
 masumi010.tadao54.hotube.site
 masumi1210.katsu73.kiesag.xyz
@@ -46795,6 +46810,7 @@ oceva.site
 ocfindlocal.com
 ochkimoscow.ru
 ochrecoursecapstone.lol
+ochrepair.lol
 ochupella.ru
 ocigaht4.pc.pl
 ocisd.com
@@ -48924,7 +48940,6 @@ patmui.com
 patonce.com
 patorodzina.pl
 patreyxha.fun
-patrickmeinhardt.de
 patriotsjersey-shop.com
 patriotsprofanshop.com
 patriotsproteamsshop.com
@@ -52250,6 +52265,7 @@ quietdetour.me
 quiline.com
 quillet.eu
 quillnestreading.lol
+quillrelay.lol
 quimbanda.com
 quintalaescondida.com
 quintania.top
@@ -52547,6 +52563,7 @@ radules.site
 rady24.waw.pl
 rael.cc
 rael.us
+raelkorea.com
 raetp9.com
 raf-store.com
 raf-zan.my.id
@@ -56074,7 +56091,6 @@ selectivestars.com
 selectlaundry.com
 selectraindustries.com
 selectyourinfo.com
-selenezero.com
 seler25k.io.vn
 seleramakngah.com
 selfarticle.com
@@ -56232,7 +56248,6 @@ seoenterprises.com.au
 seoestore.us
 seoforum.com
 seogawd.com
-seohesapmarket.com
 seohoan.com
 seoimpressions.com
 seojuice.info
@@ -56980,7 +56995,6 @@ sifan077.cc.cd
 siftportal.ru
 sifu.lol
 sifumail.com
-sify.com
 sig.de5.net
 sign-in.social
 sign-up.website
@@ -59089,6 +59103,7 @@ strideritecouponsbox.com
 strikefive.com
 stripbrushes.us
 stripeitrite.net
+stripesway.lol
 stripouts.melbourne
 strivingman.com
 stroiitelstvo.ru
@@ -60378,6 +60393,8 @@ tashjw.com
 taskforcetech.com
 taskscbo.com
 tasmakarta.pl
+tasselnudge.xyz
+tasselsway.lol
 tastaravalli.tk
 tasteofriver.com
 tastewhatyouremissing.com
@@ -61971,6 +61988,7 @@ tinyhost-temp.v6.army
 tinyhost.dns.army
 tinyhost.v6.navy
 tinymill.org
+tinyr.click
 tinyroomlife.me
 tinyshortcuts.click
 tinytimer.org
@@ -65904,6 +65922,8 @@ viralplays.com
 viralvideosf.com
 virarproperty.co.in
 virelio.cfd
+virellonotes.lol
+vireonacreradiolog.xyz
 vireonidae.com
 vireopartners.com
 virgi.net
@@ -67344,6 +67364,7 @@ weizixu.com
 wejedvv.giize.com
 wejr.in
 wekawa.com
+welaclean.com
 weldir.cf
 welikecookies.com
 weliverz.com
@@ -71983,6 +72004,7 @@ zuasu.com
 zubacteriax.com
 zubairnews.com
 zubayer.cf
+zubika.site
 zudpck.com
 zudrm1dxjnikm.cf
 zudrm1dxjnikm.ga
