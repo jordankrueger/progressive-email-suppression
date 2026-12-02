@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-11-30
+# progressive-email-suppression — generated 2026-12-02
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 72165 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 72173 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -4562,7 +4562,6 @@ adsas.com
 adsbruh.com
 adsd.org
 adsensekorea.com
-adsgiare.vn
 adshine.click
 adsjii.xyz
 adspecials.us
@@ -8112,7 +8111,6 @@ ayabozz.com
 ayag.cloud
 ayag.com
 ayah.com
-ayahseviana.io
 ayakamail.cf
 ayalamail.men
 ayamluli.space
@@ -9181,6 +9179,7 @@ be.popautomated.com
 beach.favbat.com
 beachbodysucces.net
 beaconmessenger.com
+beadtumblerowskip.lol
 beall-cpa.com
 beameagle.top
 bean.farm
@@ -11343,6 +11342,7 @@ boxmach.com
 boxmail.co
 boxmail.lol
 boxmail1.com
+boxmail1.name
 boxmailbox.club
 boxmailers.com
 boxnavi.com
@@ -11422,7 +11422,6 @@ bqsaptri.ovh
 bqv36.anonbox.net
 bqxt5.anonbox.net
 br.mintemail.com
-br5l6.anonbox.net
 br6qtmllquoxwa.cf
 br6qtmllquoxwa.ga
 br6qtmllquoxwa.gq
@@ -11630,6 +11629,7 @@ broncomower.xyz
 bronxcountylawyerinfo.com
 bronze.blatnet.com
 bronze.marksypark.com
+bronzeskimstrike.lol
 brooklynbookfestival.mobi
 brookshiers.com
 brooksideflies.com
@@ -11743,6 +11743,7 @@ bsuakrqwbd.gq
 bsuakrqwbd.ml
 bsuakrqwbd.tk
 bsubd.anonbox.net
+bsyfc.anonbox.net
 bsz.us
 bt0zvsvcqqid8.cf
 bt0zvsvcqqid8.ga
@@ -12847,6 +12848,7 @@ canvect.com
 canyontitan.fun
 canyouhearmenow.cf
 canytimes.com
+caokbose.com
 caonima.gq
 caosusaoviet.vn
 caowo.online
@@ -13595,6 +13597,7 @@ chachyn.site
 chackaut.com
 chacuo.net
 chaeri.cfd
+chaffjinkjunctionhens.lol
 chahcyrans.com
 chaichuang.com
 chainc.com
@@ -18059,6 +18062,7 @@ disdraplo.com
 disefl.com
 disfrut.es
 dish-tvsatellite.com
+disha-cre.shop
 dishcatfish.com
 dishow.net
 dishtvpackage.com
@@ -18815,6 +18819,7 @@ downloadspotbooks.site
 downloadspotfiles.site
 downloadvideoig.app
 downlowd.com
+downminglecablecupboard.lol
 downportal.tk
 downside-pest-control.co.uk
 downsmail.bid
@@ -22137,7 +22142,6 @@ expertamcmaintenance.xyz
 expertcitywalk.xyz
 expertcoolservice.xyz
 expertgpt.page
-expertgpt.tech
 expertinstallationsdxb.xyz
 expertmobi.com
 expertqusais.xyz
@@ -23885,7 +23889,6 @@ flatfile.ws
 flatidfa.org.ua
 flatimostore.cloud
 flatoledtvs.com
-flatteringsandita.biz
 flauntify.com
 flavia.lat
 flavourity.com
@@ -26143,7 +26146,6 @@ ghamil.com
 ghan.com
 ghanalandbank.com
 ghania.site
-ghastlynursyahid.biz
 ghcptmvqa.pl
 ghcrublowjob20127.com
 ghdfinestore.com
@@ -28718,6 +28720,7 @@ harvard.gq
 harvesteco.com
 harvesttmaster.com
 harvesttraders.com
+hasan-ytwg.shop
 hasanmail.ml
 hasark.site
 hasegawa.cf
@@ -28741,7 +28744,6 @@ hasold.store
 hasslex.com
 hassmiry.online
 hastana.com
-hastynurintan.io
 hasvr.online
 hat-geld.de
 hat-muzika.ru
@@ -30815,6 +30817,8 @@ hugofairbanks.com
 hugohost.pl
 huhu8686.us
 huiledargane.com
+huixue6.vip
+huixue8.vip
 huizk.com
 huj.pl
 hujike.org
@@ -31079,7 +31083,6 @@ hyprhost.com
 hyproxy.lol
 hypteo.com
 hysaryop8.pl
-hysilens.store
 hyt45763ff.cf
 hyt45763ff.ga
 hyt45763ff.gq
@@ -33457,6 +33460,7 @@ j9ysy.com
 jaaj.cf
 jaanv.com
 jabberflash.info
+jaber-yytwuq.shop
 jabmag.com
 jabpid.com
 jacckpot.site
@@ -33639,7 +33643,6 @@ jared.1amail.top
 jarilusua.com
 jaringan.design
 jarlo-london.com
-jarsdigital.sbs
 jarswa.com
 jarszone.com
 jarszone.online
@@ -34603,6 +34606,7 @@ junclutabud.xyz
 junctiondx.com
 jundw.click
 junemovo.com
+junes.cfd
 junetwo.ru
 jungemode.site
 jungkamushukum.com
@@ -35444,6 +35448,7 @@ khoi-fm.org
 khoigame.com
 khoke.nl
 khongsocho.xyz
+khonick69.com
 khonicksieure.com
 khotmail.com
 khpkufk.pl
@@ -35671,6 +35676,7 @@ kiwkiw.shop
 kiwof.com
 kiworegony.com
 kiwsz.com
+kiyo-beauty.com
 kiz.rip
 kiziwi.xyz
 kj-a.cc
@@ -39068,6 +39074,7 @@ lxupukiw4dr277kay.ga
 lxupukiw4dr277kay.gq
 lxupukiw4dr277kay.ml
 lxupukiw4dr277kay.tk
+lxvg6.anonbox.net
 lxydawang.top
 lyabobpr.com
 lycis.com
@@ -40551,7 +40558,6 @@ mailtub.com
 mailtune.ir
 mailtv.net
 mailtv.tv
-mailtwcom.xyz
 mailu.cf
 mailu.gq
 mailu.ml
@@ -49236,6 +49242,7 @@ pecintapoker.com
 pecmail.gq
 pecmail.tk
 pectcandtive.gettrials.com
+pectindippinkfoothills.lol
 pedalpatchcommunity.org
 pedangcompany.com
 pedes.spicysallads.com
@@ -49543,6 +49550,7 @@ phen375-help1.com
 phen375.tv
 phenomers.xyz
 pheolutdi.ga
+pheonixshop.store
 phh6k4ob9.pl
 phickly.site
 philadelphiaflyerjerseyshop.com
@@ -53881,6 +53889,7 @@ rinseart.com
 rio2000.tk
 riobeli.ga
 riotap.com
+ripelane.com
 ripiste.cf
 riposh.shop
 rippb.com
@@ -55892,6 +55901,7 @@ se.hc
 se.xt-size.info
 se919.com
 seaavey.site
+seabakery.icu
 seacob.com
 seafish.club
 seafish.online
@@ -56324,7 +56334,6 @@ serbaserbisoftware.site
 serbian-nedv.ru
 serenalaila.com
 serenamaintenance.com
-serendora.net
 serenith.cfd
 serenitysjournal.com
 sergeymavrodi.org
@@ -56571,7 +56580,6 @@ sgisfg.com
 sgizdkbck4n8deph59.cf
 sgizdkbck4n8deph59.gq
 sgm.ovh
-sgqki.anonbox.net
 sgsda.com
 sgti.com
 sgtt.ovh
@@ -57054,7 +57062,6 @@ silverleafgroup.net
 silverlinecap.com
 silvertrophy.info
 silveth.com
-silvy.email
 silxioskj.com
 sim-simka.ru
 sim-sppg.com
@@ -57840,6 +57847,7 @@ sociefan.com
 sociloy.net
 socjaliscidopiekla.pl
 socket1212.com
+socketfeintbrassgallery.lol
 sockfoj.pl
 socksbest.com
 socmail.net
@@ -58831,7 +58839,6 @@ stationatprominence.com
 stationdance.com
 stativill.site
 statloan.info
-statsbyte.com
 stattech.info
 statusers.com
 statuspage.ga
@@ -59197,6 +59204,7 @@ studiopolka.tokyo
 studiopreis.com.br
 studioro.review
 studioworkflow.com
+studperchpocketfill.lol
 study-good.ru
 studyhub.edu.pl
 studytantra.com
@@ -60259,6 +60267,7 @@ talkwithme.info
 tallerfor.xyz
 tallest.com
 talmetry.com
+talondartoutfitshelf.lol
 taltalk.net
 taluabushop.com
 talver.online
@@ -60354,6 +60363,7 @@ taphear.com
 tapi.re
 tapiitudulu.com
 tapparade.click
+tappr.lat
 tapsitoaktl353t.ga
 tar00ih60tpt2h7.cf
 tar00ih60tpt2h7.ga
@@ -61577,7 +61587,6 @@ themedicinehat.net
 themeg.co
 themegreview.com
 themesmix.com
-themindshiftins.org
 themogensen.com
 themoneysinthelist.com
 themoon.co.uk
@@ -63800,6 +63809,7 @@ tynho.com
 tynkowanie-cktynki.pl
 tyoless.org.uk
 tyonyihi.com
+typeance.com
 typepoker.com
 typery.com
 typesoforchids.info
@@ -66826,7 +66836,6 @@ walter01.ru
 walterandnancy.com
 waltin.site
 waltoncomp.com
-wameta.cloud
 wameta.xyz
 wampsetupserver.com
 wanado.es
@@ -70449,7 +70458,6 @@ yhoo.se
 yhooo.com
 yiahoo.com
 yidongo.xyz
-yieldinstitute.org
 yieldwillow.bond
 yifan.net
 yihacihuy.top
