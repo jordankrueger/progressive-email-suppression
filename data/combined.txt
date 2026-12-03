@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-02
+# progressive-email-suppression — generated 2026-12-03
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 72173 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 72171 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -9327,6 +9327,7 @@ beiop.com
 beiwoh.com
 bejum.com
 bekasi.me
+bekxp.anonbox.net
 bel.kr
 belajaryuk.me
 belamail.org
@@ -9804,7 +9805,6 @@ bf8878.com
 bfagv.anonbox.net
 bfat7fiilie.ru
 bfc67.anonbox.net
-bfcie.anonbox.net
 bfgop.anonbox.net
 bfhgh.com
 bfile.site
@@ -20142,7 +20142,6 @@ edirasa.com
 edit-2ch.biz
 editariation.xyz
 editicon.info
-editoraprilianti.biz
 edkvq9wrizni8.cf
 edkvq9wrizni8.ga
 edkvq9wrizni8.gq
@@ -30817,6 +30816,7 @@ hugofairbanks.com
 hugohost.pl
 huhu8686.us
 huiledargane.com
+huixue1.vip
 huixue6.vip
 huixue8.vip
 huizk.com
@@ -34018,7 +34018,6 @@ jisankhan1.site
 jiskhdgbgsytre43vh.ga
 jisngg-www.xyz
 jitsuni.net
-jitteryfajarwati.co
 jiuere.com
 jiuji.asia
 jiujitsuappreviews.com
@@ -39889,7 +39888,6 @@ mailcat.biz
 mailcatch.com
 mailcatch.xyz
 mailcather.com
-mailcbds.site
 mailcc.cf
 mailcc.ga
 mailcc.gq
@@ -41431,7 +41429,6 @@ mdahld.eu.cc
 mdba.com
 mddatabank.com
 mddwgs.mil.pl
-mdeftgds.store
 mdgmk.com
 mdhc.tk
 mdo88.com
@@ -50558,7 +50555,6 @@ pp-a7.lol
 pp-ai.lol
 pp-gua.top
 pp-mc.lol
-pp-n1.lol
 pp-n6.top
 pp-no.lol
 pp-tw.cc
@@ -55096,6 +55092,7 @@ saclover.one
 saclovutonsfr9u.com
 sacnskcn.com
 sacramentoreal-estate.info
+sacredbless.com
 sacrlet.be
 sacslancelpascherfrance.com
 sacslouisvuittonpascher-fr.com
@@ -58014,6 +58011,7 @@ somestoneair.shop
 sometainia.site
 somethingsirious.com
 somniasound.com
+somnus.lat
 somoj.com
 somonsuka.com
 somosfarol.com.br
