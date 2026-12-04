@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-03
+# progressive-email-suppression — generated 2026-12-04
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 72171 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 72159 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -11684,7 +11684,6 @@ bryq.site
 brzgn.anonbox.net
 brzydmail.ml
 bs-evt.at
-bs30.fun
 bs47o.anonbox.net
 bs6bjf8wwr6ry.cf
 bs6bjf8wwr6ry.ga
@@ -15416,6 +15415,7 @@ conservativesagainstbush.com
 consfant.com
 considerinsurance.com
 consimail.com
+consistth.com
 consolidate.net
 conspicuousmichaelkors.com
 conspiracyfreak.com
@@ -17189,7 +17189,6 @@ deiter.merkez34.com
 deitermalian.site
 dejamedia.com
 dejavafurniture.com
-dejavu.moe
 dejtinggranska.com
 dekatri.cf
 dekatri.ga
@@ -21836,6 +21835,7 @@ eu.dnsabr.com
 eu.igg.biz
 eu.lakemneadows.com
 eu.oldoutnewin.com
+eu2ol.anonbox.net
 eu3ih.anonbox.net
 eu6genetic.com
 euabds.com
@@ -22900,7 +22900,6 @@ fatmize.com
 fattahkus.app
 fatub.org
 faultth.com
-faultydeniati.net
 fav.org
 fava.sld.tw
 faviconpouch.me
@@ -23864,7 +23863,6 @@ flaimenet.ir
 flakeian.com
 flameoflovedegree.com
 flamingbargains.com
-flammablekarindra.io
 flamonis.tk
 flarmail.ga
 flas.net
@@ -26453,7 +26451,6 @@ global-work.app
 global2.xyz
 globalbizflow.com
 globalcarinsurance.top
-globaldatingclub.lat
 globaleuro.net
 globalinkerpro.com
 globalkino.ru
@@ -27645,7 +27642,6 @@ gpt20260701.top
 gptmail.cc.cd
 gptmail.us.ci
 gptmail.webredirect.org
-gptonesollution.live
 gptpluz.shop
 gptpluz2.shop
 gptpremapp.me
@@ -28988,7 +28984,6 @@ heathercapture.co.uk
 heatingcoldinc.info
 heavenapps.biz.id
 heavenbliss.shop
-heavenlyyunida.biz
 heavenofgaming.com
 heavenprem1.my.id
 heavenprem2.my.id
@@ -32259,7 +32254,6 @@ incognitomail.com
 incognitomail.net
 incognitomail.org
 incomecountry.com
-incompetentgracia.net
 incomservice.com
 incorian.ru
 incorporatedmail.com
@@ -34266,7 +34260,6 @@ jokerz.sbs
 joklud.site
 jokrn.icu
 jolajola422.com
-joliechic.shop
 joliejoie.com
 jollyfree.com
 jollymove.xyz
@@ -37149,7 +37142,6 @@ lellno.gq
 lellol.dev
 lellol.tech
 lellolidk.de
-leluconnurrima.biz
 lelucoon.net
 lemanwo.com
 lemaxime.com
@@ -37567,6 +37559,7 @@ limemail.biz
 liming.de
 limiteds.me
 limon.biz.tm
+limora.lat
 limpasseboutique.com
 limsoohyang.com
 limuzyny-hummer.pl
@@ -38682,7 +38675,6 @@ lovemeet.faith
 lovemeleaveme.com
 lovemue.com
 lovepet.vip
-lovepulse.lat
 lover.lat
 lovertboy.online
 loves.dicksinhisan.us
@@ -42915,7 +42907,6 @@ monugur.com
 monumentmail.com
 monvik.online
 monvoyantperso.com
-monyal.fun
 monyal.sbs
 monyal.shop
 mooblan.ml
@@ -50423,7 +50414,6 @@ portal-ogloszeniowy-24.pl
 portal.academic.edu.rs
 portalcutter.com
 portalduniajudi.com
-portalliveai.com
 portalsehat.com
 portaltrendsarena.com
 portalvideo.info
@@ -50628,7 +50618,6 @@ pqtoxevetjoh6tk.gq
 pqtoxevetjoh6tk.ml
 pqtoxevetjoh6tk.tk
 pr1ngsil4nmu.ga
-pr2xs.anonbox.net
 pr4y.web.id
 pr7979.com
 prac6m.xyz
@@ -53266,7 +53255,6 @@ refey.site
 refez.site
 refide.com
 refina.tk
-refinedsatryadi.net
 refittrainingcentermiami.com
 refk.site
 refk.space
