@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-04
+# progressive-email-suppression — generated 2026-12-05
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 72159 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 72160 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -11927,6 +11927,7 @@ buffalocolor.com
 buffemail.com
 buffysmut.com
 buford.us.to
+bufph.anonbox.net
 bug.cl
 bugfoo.com
 bughats.online
@@ -13647,6 +13648,7 @@ chaocosen.com
 chaoji.icu
 chaonamdinh.com
 chaonhe.club
+chaos.lat
 chaos.ml
 chaosfen.com
 chaosi0t.com
@@ -26216,6 +26218,7 @@ gifmehard.ru
 gifora.com
 gift-link.com
 gift.favbat.com
+gift4prayers.de
 giftcv.com
 gifteame.com
 giftelope.com
@@ -27644,6 +27647,7 @@ gptmail.us.ci
 gptmail.webredirect.org
 gptpluz.shop
 gptpluz2.shop
+gptpluz3.shop
 gptpremapp.me
 gptworkone.dev
 gpwdrbqak.pl
@@ -28473,7 +28477,6 @@ hajckiey2.pl
 hak-pol.pl
 hakinsiyatifi.org
 halaalsearch.com
-halamanenuy.net
 halamaridfcfs.site
 halashao1.dpdns.org
 halashao3.us.ci
@@ -34216,7 +34219,6 @@ johanaeden.spithamail.top
 johanlibearth.com
 johannedavidsen.me
 johannelarsen.me
-johanssondeterry.es
 john-doe.cf
 john-doe.ga
 john-doe.gq
@@ -34333,6 +34335,7 @@ josefadventures.org
 joseihorumon.info
 josephsu.com
 josephswingle.com
+joseshdecuis.com
 josfitrawati410.ga
 josfrisca409.tk
 josgishella681.cf
@@ -38666,7 +38669,6 @@ lovelybabylady.net
 lovelycats.org
 lovelyhotmail.com
 lovelyladygirl.com
-lovelynazar.net
 lovelynhatrang.ru
 lovelyshoes.net
 lovemail.top
@@ -40824,7 +40826,6 @@ manlu.site
 manlv.site
 manlw.site
 manlx.site
-manlyyeniyansyah.biz
 manlz.site
 manm.site
 manmail.xyz
@@ -53002,7 +53003,6 @@ readyy.site
 readyz.site
 readz.site
 reaic.com
-reaktifmuslim.network
 real2realmiami.info
 realacnetreatments.com
 realantispam.com
@@ -53545,6 +53545,7 @@ rertimail.org
 rerttymail.com
 rerunway.com
 res.craigslist.org
+rescueence.com
 rescuewildlife.com
 rescvo.store
 research.gng.edu.pl
@@ -63461,6 +63462,7 @@ tubruk.trade
 tubzesk.org
 tucboxy.com
 tucineestiba.com
+tucita.lat
 tuckschool.com
 tucumcaritonite.com
 tudena.pro
@@ -67999,7 +68001,6 @@ wn3wq9irtag62.ga
 wn3wq9irtag62.gq
 wn3wq9irtag62.ml
 wn3wq9irtag62.tk
-wn5fp.anonbox.net
 wn7uz.anonbox.net
 wn8c38i.com
 wnacg.xyz
