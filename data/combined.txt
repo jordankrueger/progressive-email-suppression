@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-05
+# progressive-email-suppression — generated 2026-12-06
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 72160 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 72159 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -4049,7 +4049,6 @@ abg0i9jbyd.ml
 abg0i9jbyd.tk
 abhean.emailind.com
 abiasa.online
-abibal.site
 abidot.me
 abigail11halligan.ga
 abigail69.sexy
@@ -8461,6 +8460,7 @@ b7ba4ef3a8f6.ga
 b7bpa.anonbox.net
 b7fk3.anonbox.net
 b7fqg.anonbox.net
+b7g6z.anonbox.net
 b7nsd.anonbox.net
 b7s.ru
 b7s42.anonbox.net
@@ -10911,7 +10911,6 @@ bogpond.com
 bogpond.net.au
 bogsmail.me
 bogusflow.com
-boh3n.anonbox.net
 bohani.cf
 bohani.ga
 bohani.gq
@@ -10994,7 +10993,6 @@ bona.sld.tw
 bonacare.com
 bonackers.com
 bonco.sld.tw
-bondjol.com
 bondlayer.org
 bondmail.men
 bondmeadow.bond
@@ -17800,7 +17798,6 @@ digimusics.com
 diginey.com
 digiprice.co
 digisnaxxx.com
-digistatpure.com
 digital-bank.com
 digital-email.com
 digital-everest.ru
@@ -28371,6 +28368,7 @@ habbuntt.com
 haben-wir.com
 habenwir.com
 haberci.com
+habibhadiganteng-gmail.com
 habibulfauzan.my.id
 habitnestguide.com
 habitue.net
@@ -30548,6 +30546,7 @@ howmakeall.tk
 howmuchall.org.ua
 howmuchdowemake.com
 hown.site
+howovur.com
 howp.site
 howq.site
 howquery.com
@@ -34602,6 +34601,7 @@ junctiondx.com
 jundw.click
 junemovo.com
 junes.cfd
+junes.fyi
 junetwo.ru
 jungemode.site
 jungkamushukum.com
@@ -34892,6 +34892,7 @@ kaj3goluy2q.tk
 kajaib.social
 kajaib.studio
 kajakaib.me
+kajiferrypremium.com
 kaka0.kr
 kakadua.net
 kakao-mail.com
@@ -35125,7 +35126,6 @@ kaygroup.top
 kayilo.com
 kaynlab.com
 kaysartycles.com
-kayserilimusti.network
 kazan-nedv.ru
 kazava.tech
 kazelink.ml
@@ -46435,6 +46435,7 @@ nurkowania-base.pl
 nurpharmacy.com
 nurseryschool.ru
 nurslist.com
+nurturenatureshop.com
 nurularifin.art
 nurumassager.com
 nus.edu.sg
@@ -47360,6 +47361,7 @@ omnievents.org
 omnilog.space
 omnisent.cfd
 omnivex.cfd
+omniwork.site
 omnyo.com
 omonomon.shop
 ompatel.co.in
@@ -57168,7 +57170,6 @@ sirkelmail.com
 sirkelvip.com
 sirneo.info
 siroja.top
-sirprase.com
 sirr.de
 sirver.ru
 sisari.ru
@@ -58012,7 +58013,6 @@ song18.cam
 song18.vip
 song88.xyz
 songgallery.info
-songhana.shop
 songlists.info
 songlyricser.com
 songosng.com
@@ -58902,7 +58902,6 @@ stevefotos.com
 steveix.com
 stevenbaker.com
 stevyal.tech
-stewartsimmonsvfd.org
 stexsy.com
 stg.malibucoding.com
 stgeorgefire.com
