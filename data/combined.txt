@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-07
+# progressive-email-suppression — generated 2026-12-08
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 72440 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 72441 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -6247,6 +6247,7 @@ ander.us
 andetne.win
 andex.ru
 andhani.ml
+andly.bond
 andoni-luis-aduriz.art
 andoniluisaduriz.art
 andorra-nedv.ru
@@ -6470,7 +6471,6 @@ answers.xyz
 answersfortrivia.ml
 answersworld.ru
 antalyaescortkizlar.com
-antamdesign.site
 antamo.com
 antawii.com
 ante.com
@@ -9506,7 +9506,6 @@ berryslimming.com
 bershka-terim.space
 beruka.org
 berwie.com
-besenica.com
 beslq.shop
 besnetor.com
 besplatnie-conspecti.ru
@@ -9847,6 +9846,7 @@ bg4llrhznrom.tk
 bg56n.anonbox.net
 bg5ld.anonbox.net
 bg6i6.anonbox.net
+bg7ib.anonbox.net
 bgbed.anonbox.net
 bgboad.ga
 bgboad.ml
@@ -13549,7 +13549,6 @@ ceweknakal.ml
 cewekonline.buzz
 cewtrte555.cz.cc
 cex1z9qo.cf
-cexch.com
 cexkg50j6e.cf
 cexkg50j6e.ga
 cexkg50j6e.gq
@@ -15663,6 +15662,7 @@ cosmorph.com
 cosmos.com
 cosoinan.com
 costatop.xyz
+costcrown.com
 costinluis.com
 coswz.com
 cosxo.com
@@ -21670,6 +21670,7 @@ ertewurtiorie.co.cc
 erth.nl
 erthlink.net
 erti.de
+ertinc.com
 ertki.online
 ertrterwe.com
 ertsos.online
@@ -25487,6 +25488,7 @@ gamedeal.ru
 gamededezod.com
 gamegoldies.org
 gamegregious.com
+gamelug.com
 gameme.men
 gamen.me
 gamening.com
@@ -28523,6 +28525,7 @@ hailu.publicvm.com
 haininhbc.tokyo
 haininhthi.tokyo
 haiok.cf
+hair-deals.com
 hair-shoponline.info
 hair-stylestrends.com
 hair286.ga
@@ -30899,6 +30902,7 @@ huekie.com
 huekieu.com
 hugbenefits.ga
 huge.ruimz.com
+hugeance.com
 hugesale.in
 huggsfeld.store
 hugofairbanks.com
@@ -32405,7 +32409,6 @@ indogmail.com
 indoliqueur.com
 indomaed.pw
 indomina.cf
-indomitableadinegara.io
 indomovie21.me
 indonesiaberseri.com
 indonesianherbalmedicine.com
@@ -33589,7 +33592,6 @@ jacquispiers.com
 jad32.cf
 jad32.ga
 jad32.gq
-jadecouture.shop
 jadehaven.cyou
 jadenursery.top
 jadeschoice.com
@@ -35979,6 +35981,7 @@ knw4maauci3njqa.cf
 knw4maauci3njqa.gq
 knw4maauci3njqa.ml
 knw4maauci3njqa.tk
+knyda.com
 knymue.xyz
 knzora.com
 ko76nh.com
@@ -36148,6 +36151,7 @@ korvanta.cfd
 korzystnykredyt.com.pl
 kos21.com
 kosam.tech
+kosave.com
 kosgcg0y5cd9.cf
 kosgcg0y5cd9.ga
 kosgcg0y5cd9.gq
@@ -36311,6 +36315,7 @@ krtjrzdt1cg2br.ga
 krtjrzdt1cg2br.gq
 krtjrzdt1cg2br.ml
 krtjrzdt1cg2br.tk
+kruat.com
 kruay.com
 krunsea.com
 krupp.cf
@@ -42459,6 +42464,7 @@ mitraprem.com
 mitraprem.online
 mitraprem.site
 mitrasbo.com
+mitsibishi.com
 mitsu.lat
 mitsubishi-asx.cf
 mitsubishi-asx.ga
@@ -50705,7 +50711,6 @@ pozyczkoserwis.pl
 pozyjo.eu
 pp-a1.lol
 pp-a7.lol
-pp-ai.lol
 pp-gua.top
 pp-mc.lol
 pp-n6.top
@@ -51466,7 +51471,6 @@ psyhicsydney.com
 psyiszkolenie.com
 psymedic.ru
 psymejsc.pl
-pt-cc.lol
 pt-games.com
 ptc.vuforia.us
 ptc5v.anonbox.net
@@ -53899,7 +53903,6 @@ rfzaym.ru
 rfzpnrbpv.top
 rgb9000.net
 rgbeastcomputers.site
-rgcpb.anonbox.net
 rgdoubtdhq.com
 rgers.com
 rgmail.com
@@ -66447,7 +66450,6 @@ vmm.indevs.in
 vmpanda.com
 vmrdn.anonbox.net
 vmvmv.shop
-vmvzzmv.shop
 vn-one.com
 vn92wutocpclwugc.cf
 vn92wutocpclwugc.ga
@@ -71050,7 +71052,6 @@ yourfastmail.com
 yourfilm.pl
 yourfilmsite.com
 yourfitnessguide.org
-yourfreegalleries.net
 yourfreemail.bid
 yourfreemail.stream
 yourfreemail.streammmail.men
