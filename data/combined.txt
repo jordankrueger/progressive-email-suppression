@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-08
+# progressive-email-suppression — generated 2026-12-09
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 72441 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 72432 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -4617,6 +4617,7 @@ adveuble.com
 advew.com
 advextreme.com
 advidsstudio.co
+adviseity.com
 advisorwe.us
 advitise.com
 adviva-odsz.com
@@ -6323,7 +6324,6 @@ angushof.de
 anh123.ga
 anhalim.me
 anhaysuka.com
-anheakao.xyz
 anhiqojkaq1.abrdns.com
 anhmaybietchoi.com
 anhthu.org
@@ -8486,6 +8486,7 @@ b7t98zhdrtsckm.ga
 b7t98zhdrtsckm.ml
 b7t98zhdrtsckm.tk
 b7td7.anonbox.net
+b7upj.anonbox.net
 b7wlp.anonbox.net
 b7yug.anonbox.net
 b83gritty1eoavex.cf
@@ -8642,7 +8643,6 @@ badboygirlpowa.com
 badcreditloans.elang.org
 badcreditloanss.co.uk
 badfat.com
-badfist.com
 badger.tel
 badgerhole.com
 badgerland.eu
@@ -9944,7 +9944,6 @@ bhwjl.anonbox.net
 bhyson.site
 bi5zg.anonbox.net
 biai5.anonbox.net
-bialode.com
 bialy.agencja-csk.pl
 bialystokkabury.pl
 biasalah.me
@@ -11874,7 +11873,6 @@ btopeworld.com
 btopnworld.com
 btpd3.anonbox.net
 btpenworld.com
-btrvo.anonbox.net
 btrz.site
 btsb5.anonbox.net
 btsblock.com
@@ -16832,7 +16830,6 @@ datchuban.top
 datdonshopee.site
 dategalaxy.lat
 dateharbor.lat
-datehype.com
 datemail.online
 datenschutz.ru
 datespot.lat
@@ -18484,7 +18481,6 @@ docsc.site
 docsd.site
 docse.site
 docsf.site
-docsfy.com
 docsh.site
 docsi.site
 docsj.site
@@ -30847,7 +30843,6 @@ httpqwik.ga
 https.edu.kg
 httpsgreenwichmeantime.in
 httpsouq-dot.com
-httpsu.com
 httptuan.com
 httpvkporn.ru
 httsmvk.com
@@ -31729,7 +31724,6 @@ idu4aa4.info
 iduitype.info
 idurse.com
 idvdclubs.com
-idwager.com
 idx4.com
 idxue.com
 idyro.com
@@ -33471,7 +33465,6 @@ iya.my.id
 iyaomail.com
 iyapokers.com
 iyettslod.com
-iyfr.es
 iymail.com
 iymktphn.com
 iyomail.com
@@ -34656,7 +34649,6 @@ jujucrafts.com
 jujuinbox.info
 jujuso.com
 jujusou.com
-juliachic.shop
 juliejeremiassen.me
 juliett.november.webmailious.top
 juliman.me
@@ -41686,6 +41678,7 @@ meesterlijkmoederschap.nl
 meet-me.live
 meetaura.lat
 meethornygirls.top
+meetincome.com
 meetingpoint-point.com
 meetingtech.biz.id
 meetlocalhorny.top
@@ -44403,7 +44396,6 @@ myzone.press
 myzx.com
 myzxseo.net
 mzagency.pl
-mzastore.com
 mzbysdi.pl
 mzhttm.com
 mzico.com
@@ -63899,7 +63891,6 @@ twood.tk
 tworcyatrakcji.pl
 tworcyimprez.pl
 tworzenieserwisow.com
-twosouls.lat
 twoweirdtricks.com
 twsexy66.info
 twsh.us
@@ -64219,6 +64210,7 @@ ucche.us
 uccuyosanjuan.com
 ucemail.com
 ucgbc.org
+uchan.lat
 ucho.top
 uchs.com
 ucibingslamet.art
@@ -69614,7 +69606,6 @@ xumail.ml
 xumail.tk
 xunapcompany.us
 xunbd.icu
-xuncoco.es
 xunika.uk
 xuniyxa.ru
 xuogcbcxw.pl
