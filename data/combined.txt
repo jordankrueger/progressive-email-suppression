@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-10
+# progressive-email-suppression — generated 2026-12-11
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 72672 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 72675 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -29277,6 +29277,7 @@ henolclock.in
 henrikoffice.us
 henry-mail.ml
 henrydady1122.cc
+henrykreel.space
 heocondeisng.cc
 hepledsc.com
 her.cowsnbullz.com
@@ -32589,6 +32590,7 @@ ingilterevize.eu
 ingles90dias.space
 ingleses.articles.vip
 inglewoodpaydayloans.info
+inglosh.com
 ingridyrodrigo.com
 ingrok.win
 inhealthcds.com
@@ -35019,6 +35021,7 @@ k5ia3.anonbox.net
 k5mgq.anonbox.net
 k5vin1.xorg.pl
 k60.info
+k6lr7.anonbox.net
 k7vv2.anonbox.net
 k7y4f.anonbox.net
 k99.fun
@@ -50951,6 +50954,7 @@ pradaoutletshopjp.com
 pradaoutletus.us
 pradapursejp.com
 pradapursejp.org
+prafessur.com
 pragmatic.website
 prairieconnectco.com
 pramolcroonmant.xyz
@@ -51180,7 +51184,6 @@ primotor.com
 primtech.cn
 prin.be
 prince-khan.tk
-prince.id
 princeroyal.net
 princesscutengagementringsinfo.info
 princeton-edu.com
@@ -64487,7 +64490,6 @@ uenct2012.info
 uengagednp.com
 uenglandrn.com
 ueno-kojun.com
-ueqmm.anonbox.net
 uetimer.com
 uewodia.com
 uewryweqiwuea.tk
@@ -65312,6 +65314,7 @@ uspsp.top
 usrl71x.camdvr.org
 ussje.com
 ussv.club
+usteel.lat
 ustorp.com
 ustudentli.com
 ustvgo.click
