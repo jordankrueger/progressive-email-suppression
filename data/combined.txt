@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-11
+# progressive-email-suppression — generated 2026-12-12
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 72675 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 72674 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -1891,7 +1891,6 @@
 4006677777.com
 400gmail.com
 401010.xyz
-401202.xyz
 401gmail.com
 402gmail.com
 404box.com
@@ -8136,7 +8135,6 @@ ayah.com
 ayakamail.cf
 ayalamail.men
 ayamluli.space
-ayazmarket.network
 ayblieufuav.cf
 ayblieufuav.ga
 ayblieufuav.gq
@@ -8450,7 +8448,6 @@ b5aeh.anonbox.net
 b5c53.anonbox.net
 b5eb6.anonbox.net
 b5eyv.anonbox.net
-b5nr6.anonbox.net
 b5r5wsdr6.pl
 b5safaria.com
 b5umv.anonbox.net
@@ -8482,6 +8479,7 @@ b6xufbtfpqco.ga
 b6xufbtfpqco.gq
 b6xufbtfpqco.ml
 b6xufbtfpqco.tk
+b6yql.anonbox.net
 b6zel.anonbox.net
 b6zui.anonbox.net
 b755t.anonbox.net
@@ -71425,6 +71423,7 @@ yrxwvnaovm.pl
 ysahoo.com
 ysbcglobal.net
 ysc.co.in
+ysdsmail.com
 ysfuddr.top
 ysgdjd.fun
 yshdnhh.click
