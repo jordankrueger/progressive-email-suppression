@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-12
+# progressive-email-suppression — generated 2026-12-13
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 72674 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 72675 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -6125,7 +6125,6 @@ amoksystems.com
 amonscietl.site
 amorazone.lat
 amoria.lat
-amorlink.lat
 amovies.in
 amoxicillincaamoxil.com
 amoxilonlineatonce.com
@@ -20733,7 +20732,6 @@ elmail.4pu.com
 elmarquesbanquetes.com
 elmiracap.com
 elmmccc.com
-elmos.es
 elmoscow.ru
 elobits.com
 eloelo.com
@@ -22077,7 +22075,6 @@ evidenceintoaction.org
 evilant.com
 evilbruce.com
 evilcomputer.com
-evilgodshop.com
 evilgodshop.uk
 evilgodshop1.uk
 evilgodshop2.uk
@@ -33634,6 +33631,7 @@ j5vhmmbdfl.ga
 j5vhmmbdfl.gq
 j5vhmmbdfl.ml
 j5vhmmbdfl.tk
+j6hxn.anonbox.net
 j7.cloudns.cx
 j7cnw81.net.pl
 j8-freemail.cf
@@ -35369,7 +35367,6 @@ kdl8zp0zdh33ltp.tk
 kdmail.xyz
 kdpsl.org
 kdrplast.com
-kds55.anonbox.net
 kdublinstj.com
 kdxcvft.xyz
 ke1le.cyou
@@ -42671,6 +42668,7 @@ mkfactoryshops.com
 mkjhud.online
 mkk83.top
 mkk84.top
+mkks.site
 mkljyurffdg987.cf
 mkljyurffdg987.ga
 mkljyurffdg987.gq
@@ -53989,6 +53987,7 @@ revolvingdoorhoax.org
 revutap.com
 revy.com
 rewardents.com
+rewardsnow.net
 rewas-app-lex.com
 rewermail.com
 rewerty.fun
@@ -56428,6 +56427,7 @@ segrees.xyz
 segundamanozi.net
 sehier.fr
 seierra.com
+seikan.lat
 seikki.com
 seikopoker.com
 seishel-nedv.ru
@@ -61541,7 +61541,6 @@ terika.net
 teripanoske.com
 termail.com
 termakan.com
-termgame.net
 terminalerror.com
 terminate.tech
 terminateee12.com
@@ -62380,6 +62379,7 @@ timecomp.pl
 timecritics.com
 timegv.com
 timekr.xyz
+timeout1ms.buzz
 timesports.com.ua
 timevod.com
 timewasterarcade.com
@@ -63924,6 +63924,7 @@ tuimail.ml
 tuitdvd.click
 tujimastr09lioj.ml
 tukang.codes
+tukangtuyulhandals-gmail.com
 tukieai.com
 tuku26012023.xyz
 tukucapcut.cfd
@@ -64040,7 +64041,6 @@ tvmin7.club
 tvoe-videohd.ru
 tvonlayn2.ru
 tvonline.ml
-tvsch.site
 tvshare.space
 tvst.de
 tvvgroup.com
@@ -65678,6 +65678,7 @@ vargosmail.com
 varialomail.biz
 varissacamelia.art
 varsidesk.com
+varting.com
 varyitymilk.online
 varyitymilk.xyz
 vasculardoctor.com
