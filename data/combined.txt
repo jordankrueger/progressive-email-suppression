@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-15
+# progressive-email-suppression — generated 2026-12-16
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 73287 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 73289 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -54,7 +54,6 @@
 010gmail.com
 01130.hk
 011gmail.com
-01234.space
 012gmail.com
 017.net
 017gmail.com
@@ -1769,7 +1768,6 @@
 3h73.com
 3hackers.com
 3hermesbirkin0.com
-3hqjp.anonbox.net
 3j4rnelenwrlvni1t.ga
 3j4rnelenwrlvni1t.gq
 3j4rnelenwrlvni1t.ml
@@ -5325,7 +5323,6 @@ aisub.store
 aisubpro.click
 aisubstore.click
 aisupply.click
-aitecleco.com
 aituvip.com
 aiuepd.com
 aiuu.tech
@@ -5788,6 +5785,7 @@ allenrothclosetorganizer.com
 allerguxfpoq.com
 allergypeanut.com
 allesgutezumgeburtstag.info
+allexboutique.online
 allez.io.vn
 allfactory.com
 allfamus.com
@@ -7025,6 +7023,7 @@ arizonablogging.com
 arizonachem.com
 arkaid.qzz.io
 arkanzas-nedv.ru
+arkasa.lat
 arkatech.ml
 arkonnide.cf
 arkoo.site
@@ -10394,6 +10393,7 @@ bjvbw.anonbox.net
 bjvc.top
 bjvya.anonbox.net
 bjxr4.anonbox.net
+bjz36.anonbox.net
 bk.rru
 bk.ru.ru
 bk.ruu
@@ -15508,6 +15508,7 @@ conan-kun.online
 conast.net
 concas.net
 concealed.company
+conceptcateringbyck.com
 conceptdesigninc.com
 concetomou.eu
 conciergenb.pl
@@ -16072,7 +16073,6 @@ crisppalm.cyou
 crispstream.bond
 crispwind.cyou
 cristobalsalon.com
-criteriourbano.es
 crm-mebel.ru
 crmlands.net
 crmrc.us
@@ -16120,7 +16120,6 @@ crowity.com
 crowncasinomacau.com
 croxleypartners.net
 crpotu.com
-crsay.com
 crtapev.com
 crtfy.xyz
 crtpy.xyz
@@ -18229,7 +18228,6 @@ discorded.io
 discordmail.com
 discos4.com
 discotlanne.site
-discounp.com
 discount-allopurinol.com
 discountappledeals.com
 discountbuyreviews.org
@@ -20751,6 +20749,7 @@ eldver.com
 elearningjournal.org
 eleccionesath.com
 eleccionnatural.com
+elecling.com
 electica.com
 electriccarvehicle.com
 electricianhelp.site
@@ -28081,6 +28080,7 @@ gravexia.cfd
 gravityengine.cc
 gray.grigio.cf
 graymail.ga
+grbto.net
 great-host.in
 great-names.info
 great-pump.com
@@ -32791,6 +32791,7 @@ ingles90dias.space
 ingleses.articles.vip
 inglewoodpaydayloans.info
 inglosh.com
+ingrich.com
 ingridyrodrigo.com
 ingrok.win
 inhealthcds.com
@@ -37967,7 +37968,6 @@ lightningcomputers.com
 lightpower.pw
 lightv.online
 ligirls.ru
-ligit.shop
 ligobet56.com
 ligsb.com
 lihe555.com
@@ -39148,7 +39148,6 @@ lovebitan.xyz
 lovebitco.in
 lovebite.net
 lovecalculatorname.org
-loveconnects.lat
 lovecuirinamea.com
 lovecv.cn
 lovedc.xyz
@@ -41554,6 +41553,7 @@ marryznakomstv.ru
 mars.blatnet.com
 mars.martinandgang.com
 marsalriera.com
+marshaldecor.com
 marshkeen.bond
 marshpine.cyou
 marshpolar.cyou
@@ -43101,6 +43101,7 @@ mntechcare.com
 mntwincitieshomeloans.com
 mnvl.com
 mnvr.site
+mnx-family.com
 mnxv.com
 mnxw3.anonbox.net
 moail.ru
@@ -44285,6 +44286,7 @@ mxbin.net
 mxcdd.com
 mxclip.com
 mxdevelopment.com
+mxdus.com
 mxfuel.com
 mxg.mayloy.org
 mxgsby.com
@@ -49251,6 +49253,7 @@ pafrem3456ails.com
 pagamenti.tk
 page1ranker.com
 pagedangan.me
+pagonpae.com
 pagoya.lat
 paharpurmim.cf
 paharpurmim.ga
@@ -50699,6 +50702,7 @@ pmcindia.com
 pmdeal.com
 pmdlt.win
 pmeshki.ru
+pmheating.com
 pmlep.de
 pmpmail.org
 pmriverside.com
@@ -51460,7 +51464,6 @@ preparee.top
 preparmy.com
 prepge.com
 prescription-swimming-goggles.info
-prescriptionbyphone.com
 presences.me
 preseven.com
 presidentoto.com
@@ -58854,7 +58857,6 @@ soma.edu.pl
 somacolorado.com
 somadethcdk.site
 somalipress.com
-somanav.space
 somaroh.com
 somdhosting.com
 some.cowsnbullz.com
@@ -60257,6 +60259,7 @@ sulawesitenggara.net
 sulip.site
 sull.ga
 sullivanins.com
+sullivanplastic.com
 sullivanscafe.com
 sulphonies.xyz
 suma-group.com
@@ -69910,7 +69913,6 @@ xemtri.click
 xen-bypass.com
 xenacareholdings.com
 xenakenak.xyz
-xenamode.shop
 xengthreview.com
 xenicalprime.com
 xenloria.cfd
