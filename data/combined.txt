@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-16
+# progressive-email-suppression — generated 2026-12-17
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 73289 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 73283 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -5600,7 +5600,6 @@ alexbtz.com
 alexdrivers00.ru
 alexdrivers2013.ru
 alexecristina.com
-alexida.com
 alexinbox.site
 alexkyro.info
 alexpeattie.com
@@ -10400,6 +10399,7 @@ bk.ruu
 bk.ur
 bk3un.anonbox.net
 bk5er.anonbox.net
+bk65q.anonbox.net
 bk73d.anonbox.net
 bk7vw.anonbox.net
 bkbgzsrxt.pl
@@ -10496,7 +10496,6 @@ blavixm.ie
 blazeent.com
 blazeli.com
 blbecek.ml
-blbt5.anonbox.net
 bleactordo.xyz
 bleb.com
 bleblebless.pl
@@ -20514,6 +20513,7 @@ effect-help.ru
 effective-pheromones.info
 effexts.com
 effobe.com
+effort.lat
 effortance.xyz
 efhuxvwd.pl
 eflfnskgw2.com
@@ -29341,7 +29341,6 @@ heartburnnomorereview.info
 hearthandhomechimneys.co.uk
 hearthealthy.co.uk
 heartiysaa.com
-heartlink.lat
 heartrate.com
 heartratemonitorstoday.com
 heartter.tk
@@ -45037,7 +45036,6 @@ naprb.com
 napthex4.com
 napthex55.net
 naptz.cfd
-naqulu.com
 narcoboy.sbs
 nares.de
 narjwoosyn.pl
@@ -48601,7 +48599,6 @@ orion.tr
 oriondertest.it
 orionwebs.net
 oriwijn.com
-orkaled.es
 orlandoroofreplacement.com
 orleasi.com
 ormtalk.com
@@ -53765,6 +53762,7 @@ realwebcontent.info
 reamtv.com
 reanult.com
 reapsa.com
+rearised.com
 reason.edu.pl
 reatreast.site
 rebag.cf
@@ -54836,7 +54834,6 @@ roarr.app
 roarrunner.com
 roarunner.com
 roastedtastyfood.com
-roastic.com
 roastscreen.com
 rob4sib.org
 robbinsv.ml
@@ -55036,7 +55033,6 @@ romagnabeach.com
 romail.site
 romail9.com
 romails.net
-romancelane.lat
 romania-nedv.ru
 romaniansalsafestival.com
 romanstatues.net
@@ -59374,7 +59370,6 @@ spot.oldoutnewin.com
 spot.poisedtoshrike.com
 spot.popautomated.com
 spotale.com
-spotitidku.me
 spotiy.site
 spotlightdiary.com
 spotlightgossip.com
@@ -62673,7 +62668,6 @@ this.marksypark.com
 this.oldoutnewin.com
 this.ploooop.com
 thisdont.work
-thisgarry.xyz
 thishereplace.net
 thisisatrick.com
 thisisfashion.net
