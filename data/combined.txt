@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-17
+# progressive-email-suppression — generated 2026-12-18
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 73283 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 73282 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -12102,6 +12102,7 @@ buntuty.ga
 buntuty.ml
 buomeng.com
 buon.club
+buqkd.anonbox.net
 burakarda.xyz
 burangir.com
 burberry-australia.info
@@ -19101,6 +19102,7 @@ drak4ina.com
 drake.cloudns.nz
 drakorfor.me
 draluq.cfd
+dralyx.lat
 drama.tw
 dramamixio.icu
 dramashow.ru
@@ -19324,7 +19326,6 @@ ds-3.ml
 ds-3.tk
 ds-love.space
 ds-lover.ru
-ds4cz.anonbox.net
 ds4kojima.com
 dsaca.com
 dsad.de
@@ -34004,7 +34005,6 @@ janekimmy.com
 janestore.xyz
 janet-online.com
 janewsonline.com
-jangandek.space
 janganiri.online
 janganjadiabu1.tk
 janganjadiabu10.gq
@@ -36750,7 +36750,6 @@ kudaponiea.ga
 kudaponiea.ml
 kudaponiea.tk
 kudaterbang.gq
-kudimi.com
 kudzu.info.pl
 kue747rfvg.cf
 kue747rfvg.ga
@@ -42199,7 +42198,6 @@ meltedbrownies.com
 meltmail.com
 meltp.com
 melvinscharity.org
-melyshop.es
 melzmail.co.uk
 memailme.co.uk
 member.lat
@@ -64225,7 +64223,6 @@ trueplume.cyou
 truereligionbrandmart.com
 truereligionjeansdublin.eu
 truestar.cyou
-truevibe.lat
 trufilth.com
 truhempire.com
 trujillon.xyz
@@ -65496,6 +65493,7 @@ unraveled.us
 unrealsoft.tk
 unrise.ch
 unseen.eu
+unstonco.com
 unsy3woc.aid.pl
 untract.com
 untricially.xyz
@@ -69114,6 +69112,7 @@ wod.luk2.com
 wodeda.com
 woe.com
 woermawoerma1.info
+woffi.lat
 wofsrm6ty26tt.cf
 wofsrm6ty26tt.ga
 wofsrm6ty26tt.gq
