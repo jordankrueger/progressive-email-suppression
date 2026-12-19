@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-18
+# progressive-email-suppression — generated 2026-12-19
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 73282 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 73280 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -7892,6 +7892,7 @@ avp1brunupzs8ipef.tk
 avq69cb.loseyourip.com
 avr.ze.cx
 avr1.org
+avrothix.online
 avslenjlu.pl
 avsqf.cfd
 avstria-nedv.ru
@@ -11819,6 +11820,7 @@ bspamfree.org
 bspin.club
 bspooky.com
 bsquochoai.ga
+bsr4o.anonbox.net
 bss3d.anonbox.net
 bst-72.com
 bst5m.anonbox.net
@@ -15904,6 +15906,7 @@ cpaurl.com
 cpav3.com
 cpc.cx
 cpcprint.com
+cpcut.shop
 cpdglaw.com.com
 cpeo3.anonbox.net
 cpf-info.com
@@ -19331,7 +19334,6 @@ dsaca.com
 dsad.de
 dsafsa.ch
 dsajdhjgbgf.info
-dsantoro.es
 dsapoponarfag.com
 dsas.de
 dsasd.com
@@ -20673,7 +20675,6 @@ ejaculationprecoce911.com
 ejaculationtrainerreviewed.com
 ejajmail.com
 ejapangirls.com
-ejby3.anonbox.net
 ejdy1hr9b.pl
 ejez.com
 ejh3ztqvlw.cf
@@ -34005,7 +34006,6 @@ janekimmy.com
 janestore.xyz
 janet-online.com
 janewsonline.com
-janganiri.online
 janganjadiabu1.tk
 janganjadiabu10.gq
 janganjadiabu2.ml
@@ -37193,7 +37193,6 @@ lampadaire.cf
 lampartist.com
 lampdocs.com
 lamseochuan.com
-lamshop.site
 lan-utan-uc-se.com
 lanaa.site
 lancastercoc.com
@@ -53558,7 +53557,6 @@ raymondjames.co
 rayofshadow.xyz
 rayong.mobi
 rayrayactive.com
-rayyanta.com
 razemail.com
 razeny.com
 razernv.com
@@ -67982,6 +67980,7 @@ waskitacorp.gq
 waskitacorp.ml
 waskitacorp.tk
 wassermann.freshbreadcrumbs.com
+wasted.lat
 wasteland.rfc822.org
 watacukrowaa.pl
 watashiyuo.cf
@@ -72032,7 +72031,6 @@ ysngdtw55n.top
 ysnhd-latt.sbs
 yspend.com
 ysuhd.art
-ysweb.id
 yszmy.cn
 yt-creator.com
 yt-dl.net
