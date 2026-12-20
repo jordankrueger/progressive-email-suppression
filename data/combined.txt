@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-19
+# progressive-email-suppression — generated 2026-12-20
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 73280 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 73281 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -13378,7 +13378,6 @@ ccid.de
 ccimran.buzz
 cckuy.com
 cckuy.site
-cckuy.space
 ccm8klz.camdvr.org
 ccmail.men
 ccmail.uk
@@ -15284,6 +15283,7 @@ colorado-nedv.ru
 coloradoapplianceservice.com
 coloradoes.com
 colorcastmail.com
+colorhey.com
 colorweb.cf
 colosophich.site
 coltprint.com
@@ -16670,7 +16670,6 @@ d5ipveksro9oqo.ga
 d5ipveksro9oqo.gq
 d5ipveksro9oqo.ml
 d5ipveksro9oqo.tk
-d5ljl.anonbox.net
 d5wwjwry.com.pl
 d75d8ntsa0crxshlih.cf
 d75d8ntsa0crxshlih.ga
@@ -16825,6 +16824,7 @@ dalevillevfw.com
 daliamodels.pl
 dalins.com
 dallaisd.org
+dallas.lat
 dallascowboysjersey.us
 dallasdaybook.com
 dallasftworthdaybook.com
@@ -20206,6 +20206,7 @@ ebialrh.com
 ebignews.com
 ebing.com
 ebith.anonbox.net
+ebkws.anonbox.net
 ebmail.co
 ebmail.com
 ebnaoqle657.cf
@@ -25840,7 +25841,6 @@ garrynacov.cf
 gartenarbeiten-muenchen.ovh
 garudaesports.com
 garudafocus.my.id
-garyoliver.es
 garyschollmeier.com
 gas-avto.com
 gas-spark-plugs.pp.ua
@@ -36472,7 +36472,6 @@ kormail.xyz
 korneri.net
 korona-nedvizhimosti.ru
 korozy.de
-korrect.cfd
 korsakov-crb.ru
 korutbete.cf
 korvanta.cfd
@@ -51326,6 +51325,7 @@ prairieconnectco.com
 pramolcroonmant.xyz
 pranto.me
 prasannasafetynets.com
+prasenor.com
 prass.me
 pratik-ik.com
 pratikmail.com
@@ -51955,6 +51955,7 @@ psettinge5.com
 pseudoname.io
 pseyusv.com
 psh.me
+pshow.lat
 psicanalisi.org
 psiek.com
 psikus.pl
@@ -55513,6 +55514,7 @@ rvmail.xyz
 rvneous.com
 rvrecruitment.com
 rvrsemortage.bid
+rvseice.com
 rw1aifc.camdvr.org
 rw24.de
 rw9.net
@@ -61008,7 +61010,6 @@ tab-24.pl
 tab.hellohappy2.com
 tab.poisedtoshrike.com
 tabelon.com
-tabgs-sg.xyz
 tabithaanaya.livefreemail.top
 tabletas.top
 tabletdiscountdeals.com
