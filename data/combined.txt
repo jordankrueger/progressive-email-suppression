@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-20
+# progressive-email-suppression — generated 2026-12-21
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 73281 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 73272 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -2845,6 +2845,7 @@
 6vgflujwsc.ml
 6xf64.anonbox.net
 6xtx.com
+6yrcn.anonbox.net
 6ys.tech
 7-attorney.com
 7.1.gmail.com.gmail.com.5.01.cad.edu.gr
@@ -9976,7 +9977,6 @@ bhuyarey.ml
 bhwbx.anonbox.net
 bhwjl.anonbox.net
 bhyson.site
-bi5zg.anonbox.net
 biai5.anonbox.net
 bialy.agencja-csk.pl
 bialystokkabury.pl
@@ -12981,7 +12981,6 @@ capcutku.com
 capcutku.io
 capcutmeflo.shop
 capcutmm.shop
-capcutnihbos.site
 capcutpro.click
 capcutpro.dev
 capcutpro.mom
@@ -16245,7 +16244,6 @@ csvbeacon.me
 csvcialis.com
 csvlark.me
 csw4s.anonbox.net
-csx-1.store
 cszbl.com
 ct345fgvaw.cf
 ct345fgvaw.ga
@@ -19399,7 +19397,6 @@ dthlxnt5qdshyikvly.ga
 dthlxnt5qdshyikvly.gq
 dthlxnt5qdshyikvly.ml
 dthlxnt5qdshyikvly.tk
-dtigr.xyz
 dtkursk.ru
 dtml.com
 dtmricambi.com
@@ -22364,7 +22361,6 @@ exoticcloth.net
 exoxo.com
 expanda.net
 expatinsurances.com
-expecters.site
 expectingvalue.com
 expense-monitor.ml
 experienceamg.com
@@ -35223,6 +35219,7 @@ k2idacuhgo3vzskgss.ga
 k2idacuhgo3vzskgss.gq
 k2idacuhgo3vzskgss.ml
 k2idacuhgo3vzskgss.tk
+k2kbrands.com
 k34k.com
 k3663a40w.com
 k3opticsf.com
@@ -35654,7 +35651,6 @@ kelaskonversi.com
 kelec.cf
 kelec.ga
 kelec.tk
-kelecn.monster
 kelenson.com
 kelev.biz
 kelimo.sbs
@@ -35894,7 +35890,6 @@ khtextile.com
 khti34u271y217271271.ezyro.com
 khtyler.com
 khujenao.net
-khuong.store
 khuongdz.club
 khyuz.ru
 khyz.luk2.com
@@ -39151,7 +39146,6 @@ lovediscuss.ru
 lovee.club
 lovefall.ml
 lovegivingsadaqah.org
-lovehaven.lat
 lovelacelabs.net
 lovelemk.tk
 lovelybabygirl.com
@@ -44588,7 +44582,6 @@ mylongemail2015.info
 mylovelyfeed.info
 mylovepale.live
 mylovepale.store
-mylovezya.my.id
 myltqa.com
 myluvever.com
 mymail-in.net
@@ -46507,6 +46500,7 @@ nonohairremovalonline.com
 nonspam.eu
 nonspammer.de
 nonstop-traffic-formula.com
+nontonkuys.shop
 nonze.ro
 noo.fr
 noobf.com
@@ -47895,6 +47889,7 @@ omailo.top
 oman.com
 omanarts.com
 omarnasrrr.com
+ombrallu.com
 omca.info
 omcast.net
 omdiaco.com
@@ -48060,7 +48055,6 @@ onhealth.tech
 onheb.com
 onhrrzqsubu.pl
 oniaj.com
-onick.tech
 onine.de
 onine.no
 oninmail.com
@@ -48336,7 +48330,6 @@ opamtis.online
 opanv.com
 opayq.com
 opelkun.net
-opelkun.online
 opelmail.com
 opemails.com
 open-domains.info
@@ -48536,6 +48529,7 @@ orangotango.ml
 orangotango.tk
 orante.xyz
 oravantis.cfd
+orave.lat
 oravell.cfd
 orbit25k.io.vn
 orbitforce.com
@@ -56757,7 +56751,6 @@ secretemail.de
 secretfashionstore.com
 secretluxurystore.com
 secretmystic.ru
-secretreview.net
 secretsaiyan.xyz
 secretsurveyreviews.info
 secti.ga
@@ -57151,7 +57144,6 @@ server.ms
 server.ploooop.com
 server.poisedtoshrike.com
 server.popautomated.com
-serverboosts.net
 servergem.com
 serverjavascript.com
 servermaps.net
@@ -60065,7 +60057,6 @@ student.semar.edu.pl
 student.unibiz.edu.pl
 studentdonor.org
 studentlendingworks.com
-studentlettingspoint.com
 studentloaninterestdeduction.info
 studentmail.me
 students-class1.ml
