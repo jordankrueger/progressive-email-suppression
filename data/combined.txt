@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-23
+# progressive-email-suppression — generated 2026-12-24
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 74188 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 74202 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -1737,6 +1737,7 @@
 3etvi1zbiuv9n.tk
 3ew.usa.cc
 3fdn.com
+3fduj.anonbox.net
 3fhjcewk.pl
 3fih4.anonbox.net
 3fsv.site
@@ -12536,7 +12537,6 @@ byj53bbd4.pl
 byjkprh.top
 bylup.com
 bymail.info
-bymcn.anonbox.net
 byn.laurada.fr
 byng.de
 byom.de
@@ -16202,6 +16202,7 @@ crispsummit.bond
 crispwind.cyou
 crispzenith.cyou
 cristobalsalon.com
+crjmf.com
 crm-mebel.ru
 crmlands.net
 crmrc.us
@@ -17941,6 +17942,7 @@ dftrekp.com
 dfwdaybook.com
 dfwlqp.com
 dfworld.net
+dfwzm.net
 dfy2413negmmzg1.ml
 dfy2413negmmzg1.tk
 dfyuih.eu.cc
@@ -28059,6 +28061,7 @@ gp6786.com
 gp7777.com
 gpa.lu
 gpcharlie.com
+gpgrl.net
 gpi8eipc5cntckx2s8.cf
 gpi8eipc5cntckx2s8.ga
 gpi8eipc5cntckx2s8.gq
@@ -34623,6 +34626,7 @@ jftruyrfghd8867.ml
 jftruyrfghd8867.tk
 jfwrt.com
 jfxyl.anonbox.net
+jfzds.com
 jgaweou32tg.com
 jgeduy.buzz
 jgerbn4576aq.cf
@@ -34661,6 +34665,7 @@ jhow.ml
 jhphoto.top
 jhptraining.com
 jhsss.biz
+jhyf6d64dfff.sbs
 ji-a.cc
 ji5.de
 ji6.de
@@ -35921,6 +35926,7 @@ kcya.skin
 kd2.org
 kdesignstudio.com
 kdfgedrdf57mmj.ga
+kdfwh.net
 kdjhemail.com
 kdjngsdgsd.tk
 kdks.com
@@ -36895,6 +36901,7 @@ kqo0p9vzzrj.ga
 kqo0p9vzzrj.gq
 kqo0p9vzzrj.ml
 kqo0p9vzzrj.tk
+kqtpz.com
 kqwyqzjvrvdewth81.cf
 kqwyqzjvrvdewth81.ga
 kqwyqzjvrvdewth81.gq
@@ -41537,7 +41544,6 @@ maintenancevictory.xyz
 maintmudon.xyz
 maintsportshub.xyz
 maipersonalmail.tk
-maiphuong.online
 maisdeliveryapp.com
 maisondesjeux.com
 maisonmargeila.com
@@ -41980,6 +41986,7 @@ martinatesela.art
 martinezfamilia.com
 martystahl.com
 martyvole.ml
+marufprime.store
 marukushino.co.jp
 marutv.site
 marvelcomicssupers.online
@@ -46338,6 +46345,7 @@ ng9rcmxkhbpnvn4jis.gq
 ng9rcmxkhbpnvn4jis.ml
 ng9rcmxkhbpnvn4jis.tk
 ngab.email
+ngainitr.com
 ngancuk.online
 ngaydi.xyz
 ngekrit.lat
@@ -52135,6 +52143,7 @@ prismgp.com
 prismlasers.tk
 prismquillmood.lol
 prisonity.com
+priv-mail.com
 priv.beastemail.com
 privacy-mail.top
 privacy.net
@@ -53127,6 +53136,7 @@ qf1tqu1x124p4tlxkq.gq
 qf1tqu1x124p4tlxkq.ml
 qf1tqu1x124p4tlxkq.tk
 qfavori.com
+qfdxp.com
 qfhh3mmirhvhhdi3b.cf
 qfhh3mmirhvhhdi3b.ga
 qfhh3mmirhvhhdi3b.gq
@@ -55821,6 +55831,7 @@ rq1h27n291puvzd.tk
 rq3i7gcp.345.pl
 rq6668f.com
 rqmail.xyz
+rqpfk.com
 rqzuelby.pl
 rr-0.cu.cc
 rr-1.cu.cc
@@ -60295,6 +60306,7 @@ stafabandk.site
 staffburada.com
 staffchat.tk
 staffprime.com
+staforu.bond
 stagedandconfused.com
 stagingresults.net
 stainlessevil.com
@@ -69403,6 +69415,7 @@ wgltei.com
 wgqfm.anonbox.net
 wgraj.com
 wgw365.com
+wgxdq.net
 wgz.cz
 wgztc71ae.pl
 wh4f.org
@@ -69971,6 +69984,7 @@ wnbaldwy.com
 wncnw.com
 wndowslive.com
 wnk57.anonbox.net
+wnlnc.net
 wnmail.top
 wnozr.icu
 wnsocjnhz.pl

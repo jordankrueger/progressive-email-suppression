@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-23
+# progressive-email-suppression — generated 2026-12-24
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 3244 domains matching typosquat patterns of major providers
+# 3245 domains matching typosquat patterns of major providers
 0-mail.com
 000email.com
 001gmail.com
@@ -2550,6 +2550,7 @@ ppbomail.com
 pratikmail.com
 premium-emailos.com
 printemailtext.com
+priv-mail.com
 priv.beastemail.com
 privacymailshh.com
 privy-mail.com
