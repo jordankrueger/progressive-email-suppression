@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-24
+# progressive-email-suppression — generated 2026-12-25
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 74202 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 74201 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -3676,6 +3676,7 @@
 9ziqmkpzz3aif.tk
 9zjz7suyl.pl
 a--i.top
+a-ay.com
 a-b.co.za
 a-bc.net
 a-germandu.de
@@ -9946,7 +9947,6 @@ bgyfr.anonbox.net
 bgyiacczy.top
 bh4lh.org
 bh4qt.anonbox.net
-bh5zr.anonbox.net
 bhaappy0faiili.ru
 bhaappy1loadzzz.ru
 bhadoomail.com
@@ -13301,6 +13301,7 @@ catanybook.site
 catanybooks.site
 catanyfiles.site
 catanytext.site
+catastrophically.online
 catawesomebooks.site
 catawesomefiles.site
 catawesomelib.site
@@ -35989,7 +35990,6 @@ kejinxi.xyz
 kekecog.com
 keked.com
 kekita.com
-kelangthang.com
 kelasbelajar.web.id
 kelaskonversi.com
 kelec.cf
@@ -44422,6 +44422,7 @@ mtcz.us
 mtdalmshouse.fitness
 mtdalmshouse.uk
 mtdog.xyz
+mtfmi.anonbox.net
 mtgmogwysw.pl
 mtjoy.org
 mtlcz.com
@@ -60030,7 +60031,6 @@ sport-portalos.com.uk
 sport4me.info
 sportanswers.ru
 sportcornwall.org
-sportifyku.me
 sportiva.site
 sportkakaotivi.com
 sportmiet.ru
@@ -71345,7 +71345,6 @@ xunbd.icu
 xunika.uk
 xuniyxa.ru
 xuogcbcxw.pl
-xuongdam.com
 xuseca.cloud
 xusn.com
 xutemail.info
