@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-25
+# progressive-email-suppression — generated 2026-12-26
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 74201 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 74200 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -10834,6 +10834,7 @@ bmrs7.anonbox.net
 bmsojon4d.pl
 bmst4.anonbox.net
 bmtx47.com
+bmut.nl
 bmvak.anonbox.net
 bmw-ag.cf
 bmw-ag.ga
@@ -25706,6 +25707,7 @@ fynuas6a64z2mvwv.tk
 fyromtre.tk
 fyronex.cfd
 fys2zdn1o.pl
+fyvqy.anonbox.net
 fyvznloeal8.cf
 fyvznloeal8.ga
 fyvznloeal8.gq
@@ -36230,7 +36232,6 @@ khoahocseopro.com
 khoahocseoweb.com
 khoantuta.com
 khoi-fm.org
-khoigame.com
 khoke.nl
 khongsocho.xyz
 khonick69.com
@@ -53365,7 +53366,6 @@ qqipgthtrlm.ga
 qqipgthtrlm.gq
 qqipgthtrlm.ml
 qqipgthtrlm.tk
-qqjpd.anonbox.net
 qqkini.asia
 qqmimpi.com
 qqowl.club
@@ -59966,7 +59966,6 @@ sphosp.com
 sphrio.com
 spiab.biz
 spicethainj.com
-spicy.photo
 spicycartoons.com
 spicysoda.com
 spidalar.tk
@@ -62590,7 +62589,6 @@ temp.bartdevos.be
 temp.cloudns.asia
 temp.edu.pl
 temp.emeraldwebmail.com
-temp.headstrong.de
 temp.landrypf.com
 temp.ly
 temp.mail.y59.jp
@@ -71212,6 +71210,7 @@ xr3.elk.pl
 xra.co.nz
 xrap.de
 xray.lambda.livefreemail.top
+xrealitygateway.com
 xrebt.icu
 xrecruit.online
 xredb.com
