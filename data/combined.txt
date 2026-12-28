@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-27
+# progressive-email-suppression — generated 2026-12-28
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 74200 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 74199 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -16914,7 +16914,6 @@ dailycoolcare.xyz
 dailycryptomedia.com
 dailygaja.com
 dailyhealthclinic.com
-dailyjoa.com
 dailyladylog.com
 dailyloon.com
 dailynove.com
@@ -36962,6 +36961,7 @@ kristeven.tk
 kristinehansen.me
 kristinerosing.me
 kristy-rows.com
+krjwo.site
 krnf.de
 krns.com
 krnuqysd.pl
@@ -37619,6 +37619,7 @@ laparbgt.cf
 laparbgt.ga
 laparbgt.gq
 laparbgt.ml
+lapluz.pro
 lapluz.xyz
 lapooste.net
 laporinaja.com
@@ -42213,7 +42214,6 @@ mayorpoker.net
 mayre.shop
 mayschemical.com
 maysunsaluki.com
-maytinhvinhlong.info.vn
 maytree.ru
 maywa.giize.com
 mazaevka.ru
@@ -43149,6 +43149,7 @@ minexpool.cloud
 minexpoolprohub.cloud
 minggu.me
 minhaishop.click
+minhanhtran.space
 minhanhvpn.com
 minhazfb.cf
 minhazfb.ga
@@ -50084,7 +50085,6 @@ pay-pals.ga
 pay-pals.ml
 pay-pals54647.cf
 pay-pals5467.ml
-pay-pp.top
 pay.rentals
 pay2pay.com
 pay4d.space
@@ -50421,6 +50421,7 @@ penandpaper.site
 pencalc.xyz
 pencap.info
 pencemaran.com
+pencilment.com
 pendivil.site
 pendokngana.cf
 pendokngana.ga
@@ -51786,7 +51787,6 @@ pp98.gq
 pp98.ml
 pp98.tk
 pp9vdr0.ddnsfree.com
-ppaa.help
 ppabldwzsrdfr.cf
 ppabldwzsrdfr.ga
 ppabldwzsrdfr.gq
@@ -53393,6 +53393,7 @@ qsdqsdqd.com
 qsdt.com
 qsl.ro
 qsmail.cc.cd
+qstlz.anonbox.net
 qsuo.uno
 qt1.ddns.net
 qtc.org
@@ -55592,7 +55593,6 @@ rogers.xom
 rogersc.om
 rogerss.com
 roges.com
-roghv.anonbox.net
 rogjf.com
 rogowiec.com.pl
 rogres.com
@@ -55689,7 +55689,6 @@ roratu.com
 rorma.site
 roroki.cn
 rorot11.cn
-roseau.me
 rosebearmylove.ru
 rosebird.org
 rosechina.com
