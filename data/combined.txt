@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-28
+# progressive-email-suppression — generated 2026-12-29
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 74199 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 74200 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -8479,7 +8479,6 @@ b4jlg.anonbox.net
 b4l3v.anonbox.net
 b4piu.anonbox.net
 b4pp7.anonbox.net
-b4sf2.anonbox.net
 b4uc7.anonbox.net
 b4vv7.anonbox.net
 b4vvn.anonbox.net
@@ -8828,6 +8827,7 @@ balva.online
 balzola.eu
 bambase.com
 bambee.tk
+bambi.moe
 bambibaby.shop
 bambis.cat
 bamcs3.com
@@ -15514,6 +15514,7 @@ comjcast.net
 comk2.peacled.xyz
 comkcast.net
 comm.craigslist.org
+commaence.com
 commcast.net
 comments2g.com
 commercialpropertiesphilippines.com
@@ -23759,7 +23760,6 @@ ffsmortgages.com
 ffssddcc.com
 fft-mail.com
 fft.edu.do
-fftube.com
 ffuqzt.com
 ffwebookun.com
 ffyf.fashion
@@ -26886,6 +26886,7 @@ gjkk.de
 gjlslubg.biz.id
 gjozie.xyz
 gk-konsult.ru
+gk2te.anonbox.net
 gkail.com
 gkd2323c.in
 gkjeee.com
