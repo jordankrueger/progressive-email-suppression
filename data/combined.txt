@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-29
+# progressive-email-suppression — generated 2026-12-30
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 74200 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 74193 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -7178,7 +7178,6 @@ aruanimeporni20104.cz.cc
 aruba-sports.com
 arudi.ru
 aruguy20103.co.tv
-arugy.com
 arumail.com
 arumibachsin.art
 aruqmail.com
@@ -8524,7 +8523,6 @@ b6xufbtfpqco.gq
 b6xufbtfpqco.ml
 b6xufbtfpqco.tk
 b6yql.anonbox.net
-b6zel.anonbox.net
 b6zui.anonbox.net
 b755t.anonbox.net
 b7ba4ef3a8f6.ga
@@ -11641,6 +11639,7 @@ brbqx.com
 brcgi.anonbox.net
 brclip.com
 brd6w.anonbox.net
+brdtu.anonbox.net
 brdvp.site
 breadboardpies.com
 breadtimes.press
@@ -25971,7 +25970,6 @@ gamil.com
 gamilc.com
 gaminators.org
 gamingday.com
-gamintor.com
 gamio.com
 gamiol.com
 gamip.com
@@ -41422,7 +41420,6 @@ mailsup.net
 mailsupply.net
 mailswim.com
 mailswing.forum
-mailswing.xyz
 mailsy.top
 mailt.net
 mailt.top
@@ -42593,7 +42590,6 @@ mekhmon.com
 mekimex.com
 mekqh.eu.cc
 meksika-nedv.ru
-mekuron.com
 meladinpore.shop
 melapatas.space
 melatoninsideeffects.org
@@ -44458,7 +44454,6 @@ muareview.com
 muataikhoan.info
 muathegame.com
 muaviagiare.com
-mucate.com
 muchomail.com
 muchovale.com
 mucincanon.com
@@ -45698,7 +45693,6 @@ ncpine.com
 ncsar.com
 ncsoft.top
 ncstorms.com
-nctime.com
 nctm.de
 nctuiem.xyz
 ndade.eu.cc
@@ -47468,7 +47462,6 @@ nurslist.com
 nurturenatureshop.com
 nurularifin.art
 nurumassager.com
-nus.edu.sg
 nusatenggarabarat.net
 nusatenggaratimur.net
 nusjhetd.xyz
@@ -59315,6 +59308,7 @@ snowpolar.bond
 snowpure.bond
 snowpures.bond
 snowrich.cyou
+snowrot.com
 snowroyal.bond
 snowroyal.cyou
 snowsolid.bond
@@ -60726,7 +60720,6 @@ strongairconpro.xyz
 strongan.com
 stronghvactech.xyz
 strongmaintenance.xyz
-strongnutricion.es
 strongpeptides.com
 strongpesny.ru
 strongthermo.xyz
