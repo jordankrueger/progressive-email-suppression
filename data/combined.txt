@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-30
+# progressive-email-suppression — generated 2026-12-31
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 74193 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 74192 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -2752,7 +2752,6 @@
 6ceqs4enix.co19.kr
 6comcast.net
 6cq9epnn.edu.pl
-6dy.store
 6ed9cit4qpxrcngbq.cf
 6ed9cit4qpxrcngbq.ga
 6ed9cit4qpxrcngbq.gq
@@ -8476,7 +8475,6 @@ b44tz.anonbox.net
 b45y3.anonbox.net
 b4jlg.anonbox.net
 b4l3v.anonbox.net
-b4piu.anonbox.net
 b4pp7.anonbox.net
 b4uc7.anonbox.net
 b4vv7.anonbox.net
@@ -10336,6 +10334,7 @@ bitfami.com
 bitini.club
 bitlly.xyz
 bitlove.world
+bitlover.email
 bitmah.com
 bitmens.com
 bitmonkey.xyz
@@ -19722,7 +19721,6 @@ dunetrue.cyou
 dunewise.bond
 dunewise.cyou
 dunhamsports.com
-dunhila.com
 dunhila.online
 dunia-maya.net
 duniakeliling.com
@@ -30330,6 +30328,7 @@ hohohim.com
 hoi-poi.com
 hoichvu.ddnsfree.com
 hoinu.com
+hoitalsp.com
 hojen.site
 hojfccubvv.ml
 hojmail.com
@@ -31278,7 +31277,6 @@ hqjzb9shnuk3k0u48.tk
 hqnmhr.com
 hqpdf.com
 hqsecmail.com
-hqt.one
 hqv8grv8dxdkt1b.cf
 hqv8grv8dxdkt1b.ga
 hqv8grv8dxdkt1b.gq
@@ -37489,7 +37487,6 @@ laikacyber.ga
 laikacyber.gq
 laikacyber.ml
 laikacyber.tk
-lailakhan.net
 lailmiki.store
 lain.ch
 lajoska.pe.hu
@@ -40096,7 +40093,6 @@ m2project.xyz
 m2r60ff.com
 m3.guardmail.cf
 m3csz.anonbox.net
-m3player.com
 m3u5dkjyz.pl
 m4il5.pl
 m4ilweb.info
@@ -48672,6 +48668,7 @@ onmail.win
 onmail3.com
 onmailflare.com
 onmailzone.com
+onmp6.anonbox.net
 onmuscletissue.uk
 onnet.nl
 onnormal.com
@@ -56415,6 +56412,7 @@ sabahekonomi.xyz
 sabbati.it
 sabcglobal.net
 saber.9amail.top
+sabercrc.us
 sabesp.com
 sabor.lat
 sabra.pl
@@ -64968,6 +64966,7 @@ tronzillion.com
 troofer.com
 troops.online
 tropicalbass.info
+tropicojewelry.com
 tropicpvp.ml
 tropovenamail.com
 trotcourseplanner.lol
