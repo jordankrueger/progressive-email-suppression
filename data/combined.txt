@@ -1,9 +1,9 @@
-# progressive-email-suppression — generated 2026-12-31
+# progressive-email-suppression — generated 2027-01-01
 # Source: https://github.com/jordankrueger/progressive-email-suppression
 # License: mixed — see LICENSE and LICENSES/ in the source repo.
 # Compilation: CC0 1.0 where permissible; portions from
 # mailchecker (MIT), fakefilter (BSD 3-Clause), disposable-email-domains (CC0).
-# 74192 domains (two progressive advocacy orgs' historical lists + upstream community lists)
+# 74187 domains (two progressive advocacy orgs' historical lists + upstream community lists)
 0-00.usa.cc
 0-30-24.com
 0-attorney.com
@@ -2078,6 +2078,7 @@
 4fou.com
 4free.li
 4freemail.org
+4frha.anonbox.net
 4funpedia.com
 4gei7vonq5buvdvsd8y.cf
 4gei7vonq5buvdvsd8y.ga
@@ -19721,7 +19722,6 @@ dunetrue.cyou
 dunewise.bond
 dunewise.cyou
 dunhamsports.com
-dunhila.online
 dunia-maya.net
 duniakeliling.com
 duniavpn.email
@@ -19773,6 +19773,7 @@ duskvalley.cyou
 duskwave.bond
 duskyard.cyou
 dusnedesigns.ml
+duspite.com
 dusrui.com
 dust.marksypark.com
 dustinry.com
@@ -20986,7 +20987,6 @@ elite-altay.ru
 elite-seo-marketing.com
 elite.gold.edu.pl
 elite12.mygbiz.com
-elite21miners.site
 eliteavangers.pl
 eliteesig.org
 eliteevolutionrealestate.com
@@ -29423,7 +29423,6 @@ hayait.com
 hayalhost.com
 hayastana.com
 haydoo.com
-haynes.ddns.net
 hayoo.com
 hayriafaturrahman.art
 hays.ml
@@ -42603,6 +42602,7 @@ melite.shop
 mellieswelding.com
 mellowharbor.cyou
 mellymoo.com
+melodyapp.click
 melodysouvenir.com
 meloman.in
 melonic.store
@@ -47467,7 +47467,6 @@ nut.favbat.com
 nutcc.nut.cc
 nutpa.net
 nutrice.xyz
-nutrijoayo.com
 nutritiondrill.com
 nutritionreporter.com
 nutritionxtreme.com
@@ -51311,7 +51310,6 @@ podigy.net.mx
 podkarczowka.pl
 podlogi.net
 podmozon.ru
-podpiski24.online
 poegal.ru
 poehali-otdihat.ru
 poemment.com
@@ -61183,7 +61181,6 @@ supersolarpanelsuk.co.uk
 superstachel.de
 superth.in
 superti4r.dev
-supertopup.my.id
 supervk.net
 superxmr.org
 superyp.com
@@ -70485,7 +70482,6 @@ wxcv.fr.nf
 wxf07.shop
 wxhp.hair
 wxmail263.com
-wxnkf.anonbox.net
 wxnw.net
 wxsuper.com
 wxxu.hair
@@ -73930,7 +73926,6 @@ zoomintens.com
 zoominternet.net.net
 zoomisme.io
 zoomku.pro
-zooms.pro
 zoomx.cloudns.ph
 zoonnet.nl
 zoonti.pl
